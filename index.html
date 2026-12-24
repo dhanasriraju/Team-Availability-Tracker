@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Availability Tracker</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="container">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">TEAM WORKSPACE</p>
+        <h1>Availability Tracker</h1>
+        <p class="subtitle">See who's ready to collaborate today.</p>
+      </div>
+      <div class="summary" aria-live="polite">
+        <span class="summary-number" id="available-count">—</span>
+        <span>available now</span>
+      </div>
+    </header>
+
+    <section class="section-heading">
+      <h2>Team members</h2>
+      <span id="member-count">Loading team…</span>
+    </section>
+    <div id="members-grid" class="members-grid" aria-live="polite"></div>
+    <p id="status-message" class="status-message" role="status"></p>
+    <footer>Team Availability Tracker <span>•</span> Status updates are saved automatically</footer>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
